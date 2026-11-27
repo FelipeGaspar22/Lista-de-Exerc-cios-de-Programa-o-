@@ -100,3 +100,29 @@ int main()
 // =====================================================================================================================================
 
 // Lista 2 - Exercício: 5
+
+/*
+
+#include <stdio.h>
+
+int main()
+{
+    
+    float angulo_graus, radianos;
+    float pi = 3.141592;
+    
+    printf("\nInsira o Valor do Angulo em Graus: ");
+    scanf("%f", &angulo_graus);
+
+    radianos = angulo_graus * (pi / 180);
+    
+    printf("\nA Conversão de %.2f Graus, Resultou em: %f Radianos", angulo_graus, radianos);
+
+    return 0;
+}
+
+*/
+
+// =====================================================================================================================================
+
+// Lista 2 - Exercício: 6
