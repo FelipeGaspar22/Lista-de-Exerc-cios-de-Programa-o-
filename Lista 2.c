@@ -76,3 +76,27 @@ int main()
 // =====================================================================================================================================
 
 // Lista 2 - Exercício: 4
+
+#include <stdio.h>
+
+/*
+
+int main()
+{
+    float graus_celsius, graus_fahrenheit;
+
+    printf("\nInsira a Temperatura em Graus Celsius: ");
+    scanf("%f", &graus_celsius);
+
+    graus_fahrenheit = (graus_celsius * (9.0 / 5.0) + 32.0);
+
+    printf("\nA conversão de %.2f Celsius para Fahrenheit resultou em: %.2f", graus_celsius, graus_fahrenheit);
+
+    return 0;
+}
+
+*/
+
+// =====================================================================================================================================
+
+// Lista 2 - Exercício: 5
