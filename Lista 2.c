@@ -126,3 +126,29 @@ int main()
 // =====================================================================================================================================
 
 // Lista 2 - Exercício: 6
+
+/*
+
+#include <stdio.h>
+
+int main()
+{
+    int number, sucessor, antecessor;
+    
+    printf("\nInsira um Numero: ");
+    scanf("%d", &number);
+    
+    sucessor = number + 1;
+    antecessor = number - 1;
+     
+    printf("\n- Numero: %d     ", number);
+    printf("\n- Sucessor: %d   ", sucessor);
+    printf("\n- Antecessor: %d ", antecessor);
+
+    return 0;
+}
+*/
+
+// =====================================================================================================================================
+
+// Lista 2 - Exercício: 7
