@@ -234,3 +234,36 @@ int main()
 // =====================================================================================================================================
 
 // Lista 2 - Exercício: 10
+
+/*
+
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int a, b, c, maiorAB, maior;
+
+    printf("Digite o primeiro valor: ");
+    scanf("%d", &a);
+
+    printf("Digite o segundo valor: ");
+    scanf("%d", &b);
+
+    printf("Digite o terceiro valor: ");
+    scanf("%d", &c);
+
+    maiorAB = (a + b + abs(a - b)) / 2;
+
+    if (maiorAB > c) {
+        maior = maiorAB;
+    } else {
+        maior = c;
+    }
+
+    printf("O maior valor e %d\n", maior);
+    
+    return 0;
+}
+
+*/
