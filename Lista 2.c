@@ -204,3 +204,33 @@ int main()
 // =====================================================================================================================================
 
 // Lista 2 - Exercício: 9
+
+/*
+
+#include <stdio.h>
+
+int main()
+{
+    double tempoViagem, velocidadeMedia;
+    double distancia, litros;
+
+    printf("\nDigite o tempo da viagem em horas: ");
+    scanf("%lf", &tempoViagem);
+
+    printf("\nDigite a velocidade media em km/h: ");
+    scanf("%lf", &velocidadeMedia);
+
+    distancia = tempoViagem * velocidadeMedia;
+    litros = distancia / 12.0;
+
+    printf("Distancia percorrida: %.2f km\n", distancia);
+    printf("Combustivel gasto: %.3f litros\n\n", litros);
+
+    return 0;
+}
+
+*/
+
+// =====================================================================================================================================
+
+// Lista 2 - Exercício: 10
