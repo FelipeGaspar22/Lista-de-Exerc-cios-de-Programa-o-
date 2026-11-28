@@ -76,10 +76,9 @@ int main()
 // =====================================================================================================================================
 
 // Lista 2 - Exercício: 4
+/*
 
 #include <stdio.h>
-
-/*
 
 int main()
 {
@@ -152,3 +151,29 @@ int main()
 // =====================================================================================================================================
 
 // Lista 2 - Exercício: 7
+
+/*
+
+#include <stdio.h>
+
+int main()
+{
+    double premioTotal = 780000.00;
+    double premioPrimeiro, premioSegundo, premioTerceiro;
+
+    premioPrimeiro = premioTotal * 0.46;
+    premioSegundo = premioTotal * 0.32;
+    premioTerceiro = premioTotal - premioPrimeiro - premioSegundo;
+
+    printf("Primeiro ganhador: R$ %.2f\n", premioPrimeiro);
+    printf("Segundo ganhador: R$ %.2f\n", premioSegundo);
+    printf("Terceiro ganhador: R$ %.2f\n\n", premioTerceiro);
+
+    return 0;
+}
+
+*/
+
+// =====================================================================================================================================
+
+// Lista 2 - Exercício: 8
